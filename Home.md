@@ -1,2 +1,2 @@
 Welcome to the FirstRepos wiki!
-[Home](ofeofe)
+[Home](Главная страница)
